@@ -1,0 +1,25 @@
+## build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+## vscode
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+*.user
+*.suo
+*.userprefs
+
+## os files
+.DS_Store
+Thumbs.db
+
+## local tooling and temp files
+*.tmp
+*.bak
+*.swp
